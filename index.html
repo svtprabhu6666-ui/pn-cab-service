@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PN CAB SERVICE - Premium Travel Partner</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Basic Reset */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background-color: #f0f2f5; color: #333; line-height: 1.6; }
+
+        /* Header Section - Hero Banner */
+        header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://source.unsplash.com/1600x900/?night,city,road,car'); /* Oru dummy background image */
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom: 5px solid #ffcc00;
+        }
+        header h1 { font-size: 2.5em; font-weight: 600; letter-spacing: 1px; margin-bottom: 10px; color: #ffcc00; }
+        header p { font-size: 1.2em; opacity: 0.9; }
+
+        /* Main Container */
+        .main-container {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 0 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+        }
+
+        /* Features Section */
+        .features-section {
+            flex: 1 1 300px;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+        .features-section h3 { color: #003366; margin-bottom: 20px; text-align: center; }
+        .feature-item { display: flex; align-items: center; margin-bottom: 15px; }
+        .feature-icon {
+            background-color: #e3f2fd;
+            color: #003366;
+            width: 40px; height: 40px;
+            display: flex; align-items: center; justify-content: center;
+            border-radius: 50%;
+            margin-right: 15px;
+            font-size: 18px;
+        }
+
+        /* Booking Form Section */
+        .booking-section {
+            flex: 1 1 350px;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-top: 5px solid #25D366; /* WhatsApp Green border */
+        }
+        .booking-section h3 { text-align: center; color: #003366; margin-bottom: 25px; }
+
+        /* Form Elements styling */
+        .form-group { margin-bottom: 15px; }
+        .form-label { display: block; margin-bottom: 5px; font-weight: 600; font-size: 0.9em; color: #555; }
+        input, select {
+            width: 100%; padding: 12px 15px;
+            border: 1px solid #ddd; border-radius: 8px;
+            font-family: 'Poppins', sans-serif; font-size: 14px;
+            transition: border-color 0.3s;
+        }
+        input:focus, select:focus { outline: none; border-color: #25D366; }
+
+        /* WhatsApp Button Styling */
+        .whatsapp-btn {
+            width: 100%; padding: 15px;
+            background-color: #25D366; color: white;
+            font-size: 18px; font-weight: 600;
+            border: none; border-radius: 8px;
+            cursor: pointer; display: flex;
+            align-items: center; justify-content: center;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+        .whatsapp-btn i { margin-right: 10px; font-size: 22px; }
+        .whatsapp-btn:hover { background-color: #128C7E; transform: translateY(-2px); box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3); }
+        .whatsapp-btn:active { transform: translateY(0); }
+
+        .footer { text-align: center; padding: 20px; color: #777; font-size: 0.9em; margin-top: 30px; }
+
+        /* Mobile Responsive adjustment */
+        @media (max-width: 600px) {
+            header h1 { font-size: 2em; }
+            .main-container { flex-direction: column; }
+            .features-section, .booking-section { flex: auto; width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>PN CAB SERVICE</h1>
+        <p>Your Safe & Reliable Travel Partner</p>
+    </header>
+
+    <div class="main-container">
+        <div class="features-section">
+            <h3><i class="fas fa-taxi"></i> Why Choose Us?</h3>
+            <div class="feature-item">
+                <div class="feature-icon"><i class="fas fa-clock"></i></div>
+                <div>Cab Available 24/7</div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+                <div>Quick Response</div>
+            </div>
+             <div class="feature-item">
+                <div class="feature-icon"><i class="fas fa-mobile-alt"></i></div>
+                <div>Easy Booking</div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon"><i class="fas fa-car-side"></i></div>
+                <div>Instant Ride</div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon"><i class="fas fa-map-marked-alt"></i></div>
+                <div>All State Serviceable</div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon"><i class="fas fa-exchange-alt"></i></div>
+                <div>One-Way & Two-Way</div>
+            </div>
+        </div>
+
+        <div class="booking-section">
+            <h3>Quick Ride Booking</h3>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label class="form-label">Unga Peyar (Name)</label>
+                    <input type="text" id="name" placeholder="Enter your name">
+                </div>
+                
+                <div class="form-group">
+                     <label class="form-label">Phone Number</label>
+                    <input type="tel" id="phone" placeholder="Enter phone number">
+                </div>
+
+                <div class="form-group">
+                     <label class="form-label">Pickup Location (Engirundhu)</label>
+                    <input type="text" id="pickup" placeholder="Enter pickup point">
+                </div>
+                 <div class="form-group">
+                     <label class="form-label">Drop Location (Enga Poga Venum)</label>
+                    <input type="text" id="drop" placeholder="Enter drop point">
+                </div>
+
+                <div class="form-group">
+                     <label class="form-label">Trip Type</label>
+                    <select id="tripType">
+                        <option value="One-Way">One-Way Drop</option>
+                        <option value="Two-Way (Round Trip)">Two-Way (Round Trip)</option>
+                    </select>
+                </div>
+                 <div class="form-group">
+                     <label class="form-label">Date & Time</label>
+                    <input type="datetime-local" id="dateTime">
+                </div>
+                
+                <button type="button" class="whatsapp-btn" onclick="sendToWhatsApp()">
+                    <i class="fab fa-whatsapp"></i> Book Now on WhatsApp
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <div class="footer">© 2024 PN CAB SERVICE. Always at your service.</div>
+
+    <script>
+        function sendToWhatsApp() {
+            // Getting Values
+            let name = document.getElementById('name').value;
+            let phone = document.getElementById('phone').value;
+            let pickup = document.getElementById('pickup').value;
+            let drop = document.getElementById('drop').value;
+            let tripType = document.getElementById('tripType').value;
+            let dateTime = document.getElementById('dateTime').value;
+
+            // Simple Validation Check
+            if(name === "" || phone === "" || pickup === "" || drop === "") {
+                alert("Dayavu seidhu mukkiyamana details-ai fill pannavum.");
+                return;
+            }
+
+            // Your WhatsApp Number
+            let whatsappNumber = "919894249918"; 
+
+            // Constructing the message with emojis and bold text
+            let message = "🚖 New PN CAB Booking Request 🚖%0a" + 
+                          "_%0a%0a" +
+                          "👤 Name: " + name + "%0a" +
+                          "📞 Phone: " + phone + "%0a" +
+                          "📍 Pickup: " + pickup + "%0a" +
+                          "🏁 Drop: " + drop + "%0a" +
+                          "🔄 Trip Type: " + tripType + "%0a" +
+                          "📅 Time: " + dateTime + "%0a" +
+                          "_%0a" +
+                          "Please confirm availability.";
+
+            // Redirect to WhatsApp
+            let url = "https://wa.me/" + whatsappNumber + "?text=" + message;
+            window.open(url, '_blank').focus();
+        }
+    </script>
+
+</body>
+</html>
